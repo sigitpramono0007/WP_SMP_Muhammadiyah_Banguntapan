@@ -1,0 +1,5 @@
+.smp-gallery-list{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;padding:0;list-style:none}
+.smp-gallery-list li{position:relative;width:110px;height:110px;margin:0;cursor:move;border:1px solid #c3c4c7;background:#f6f7f7}
+.smp-gallery-list img{display:block;width:100%;height:100%;object-fit:cover}
+.smp-gallery-remove{position:absolute;top:2px;right:2px;width:24px;height:24px;padding:0;border:0;border-radius:50%;background:#b32d2e;color:#fff;font-size:18px;line-height:24px;cursor:pointer}
+.smp-gallery-placeholder{width:110px;height:110px;border:2px dashed #2271b1}

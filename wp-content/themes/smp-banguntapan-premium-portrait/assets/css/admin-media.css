@@ -1,0 +1,23 @@
+/* Hanya dimuat di halaman admin "Slideshow Beranda" & "Background Login" – tidak mengubah tampilan dashboard lain. */
+.smp-media-page .smp-slides{margin:0 0 12px;padding:0;list-style:none;max-width:760px}
+.smp-media-page .smp-slide-row{display:flex;align-items:center;gap:12px;margin:0 0 8px;padding:8px 12px 8px 8px;background:#fff;border:1px solid #c3c4c7;border-radius:4px}
+.smp-media-page .smp-slide-handle{cursor:move;color:#787c82;flex:none}
+.smp-media-page .smp-slide-no{flex:none;min-width:22px;height:22px;line-height:22px;text-align:center;border-radius:11px;background:#00762F;color:#fff;font-size:12px;font-weight:600}
+.smp-media-page .smp-slide-thumb{flex:none;width:120px;height:68px;overflow:hidden;border-radius:3px;background:#f0f0f1}
+.smp-media-page .smp-slide-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.smp-media-page .smp-slide-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#50575e}
+.smp-media-page .smp-slide-actions{display:flex;align-items:center;gap:6px;flex:none}
+.smp-media-page .smp-slide-actions .button{display:inline-flex;align-items:center;justify-content:center;min-width:32px;padding:0 4px}
+.smp-media-page .smp-slide-ph{height:84px;margin:0 0 8px;border:2px dashed #00762F;border-radius:4px;background:#f0f6f1;list-style:none}
+.smp-media-page .smp-slides-empty{padding:14px 16px;background:#fff;border:1px dashed #c3c4c7;border-radius:4px;max-width:760px}
+.smp-media-page .smp-slides-empty[hidden]{display:none}
+.smp-media-page .smp-slides-total{margin-left:10px}
+.smp-media-page .smp-login-prev{max-width:480px;margin:0 0 12px}
+.smp-media-page .smp-login-prev img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #c3c4c7}
+.smp-media-page .smp-login-none{display:block;padding:14px 16px;background:#fff;border:1px dashed #c3c4c7;border-radius:4px}
+@media (max-width:600px){
+	.smp-media-page .smp-slide-row{flex-wrap:wrap}
+	.smp-media-page .smp-slide-name{flex-basis:100%;order:5}
+	.smp-media-page .smp-slide-thumb{width:96px;height:56px}
+}
+.smp-media-page .smp-slide-actions .smp-slide-replace{padding:0 10px}

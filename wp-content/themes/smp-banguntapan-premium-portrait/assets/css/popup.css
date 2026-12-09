@@ -1,0 +1,22 @@
+/* Pop-up informasi — varian PORTRAIT: hanya gambar + tombol X (dimuat hanya saat pop-up tampil). */
+.smp-popup{--e-green:#007A3D;--e-green-d:#005F2F;--e-gold:#F7B500}
+.smp-popup{position:fixed;inset:0;z-index:100001;display:flex;align-items:center;justify-content:center;padding:24px;padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left));background:radial-gradient(120% 90% at 50% 40%,rgba(6,34,20,.7),rgba(3,14,8,.86));opacity:0;transition:opacity .32s ease}
+.smp-popup[hidden]{display:none}
+.smp-popup.is-in{opacity:1}
+/* Kotak mengikuti ukuran gambar; lebar dibatasi oleh: lebar asli gambar, lebar layar, 460px, dan tinggi layar (sesuai rasio) */
+.smp-popup__box{position:relative;flex:none;margin:0;line-height:0;border-radius:16px;background:#0c1a12;box-shadow:0 26px 64px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08);opacity:0;transform:translateY(14px) scale(.94);transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .3s ease;
+	width:min(var(--smp-w,460px),calc(100vw - 48px),460px,calc((100vh - 48px) * var(--smp-r,.8)));
+	width:min(var(--smp-w,460px),calc(100vw - 48px),460px,calc((100dvh - 48px) * var(--smp-r,.8)))}
+.smp-popup__box.is-wide{width:min(var(--smp-w,720px),calc(100vw - 48px),720px,calc((100vh - 48px) * var(--smp-r,1.5)));width:min(var(--smp-w,720px),calc(100vw - 48px),720px,calc((100dvh - 48px) * var(--smp-r,1.5)))}
+.smp-popup.is-in .smp-popup__box{opacity:1;transform:none}
+.smp-popup__pic{display:block;width:100%;height:auto;border-radius:16px;object-fit:contain;background:#0c1a12}
+.smp-popup__x{position:absolute;top:-16px;right:-16px;z-index:3;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:2px solid #fff;border-radius:50%;background:var(--e-green-d);color:#fff;line-height:0;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.4);transition:background .18s ease,color .18s ease,transform .18s ease}
+.smp-popup__x svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+.smp-popup__x:focus-visible{outline:3px solid var(--e-gold);outline-offset:2px}
+@media (hover:hover){.smp-popup__x:hover{background:var(--e-gold);color:#00391C;transform:rotate(90deg)}}
+/* kunci scroll halaman saat pop-up terbuka; --smp-sbw menjaga halaman tidak bergeser saat scrollbar hilang */
+html.smp-popup-open{overflow:hidden;padding-right:var(--smp-sbw,0)}
+@media (prefers-reduced-motion:reduce){
+	.smp-popup,.smp-popup__box{transition:opacity .01s linear!important;transform:none!important}
+	.smp-popup__x:hover{transform:none!important}
+}

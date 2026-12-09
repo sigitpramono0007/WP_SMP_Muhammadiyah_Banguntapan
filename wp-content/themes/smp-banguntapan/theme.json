@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "860px", "wideSize": "1200px" },
+    "color": {
+      "palette": [
+        { "slug": "hijau", "name": "Hijau", "color": "#00762F" },
+        { "slug": "hijau-tua", "name": "Hijau tua", "color": "#005A24" },
+        { "slug": "emas", "name": "Emas", "color": "#F2B705" },
+        { "slug": "navy", "name": "Navy", "color": "#1B1F4B" },
+        { "slug": "abu", "name": "Abu terang", "color": "#E8E8E8" },
+        { "slug": "putih", "name": "Putih", "color": "#FFFFFF" }
+      ]
+    },
+    "typography": {
+      "fluid": false,
+      "fontFamilies": [
+        { "slug": "poppins", "name": "Poppins", "fontFamily": "Poppins, system-ui, -apple-system, 'Segoe UI', sans-serif" },
+        { "slug": "open-sans", "name": "Open Sans", "fontFamily": "'Open Sans', 'Noto Sans', system-ui, sans-serif" }
+      ]
+    },
+    "spacing": { "units": ["px", "em", "rem", "%", "vw"] },
+    "useRootPaddingAwareAlignments": false
+  },
+  "styles": {
+    "color": { "background": "#ffffff", "text": "#2b2f3a" },
+    "typography": { "fontFamily": "var(--wp--preset--font-family--poppins)", "fontSize": "17px", "lineHeight": "1.7" },
+    "spacing": { "blockGap": "0", "padding": { "left": "0", "right": "0", "top": "0", "bottom": "0" } },
+    "elements": {
+      "heading": { "color": { "text": "var(--wp--preset--color--navy)" }, "typography": { "fontWeight": "700", "lineHeight": "1.25" } },
+      "link": { "color": { "text": "var(--wp--preset--color--hijau)" } },
+      "button": {
+        "color": { "background": "var(--wp--preset--color--hijau)", "text": "#ffffff" },
+        "border": { "radius": "8px" },
+        "typography": { "fontWeight": "600" }
+      }
+    }
+  }
+}
